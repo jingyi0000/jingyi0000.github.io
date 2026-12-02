@@ -17,8 +17,10 @@ Before my Ph.D. study, I received my B.Sc. degree in electronic information scie
 
 
 # 🔥 News
+- **2026.12**: Our paper [R1-UpVL](*) is accepted by **AAAI 2027**!
+- **2026.11**: Invited to serve as an Area Chair for **ICML 2027**!
 - **2026.09**: Invited to serve as an Area Chair for **ICLR 2027**!
-- **2026.06**: Our paper [MobileSAM2](*) is accepted by **ECCV 2026**! 
+- **2026.06**: Our paper [MobileSAM2](https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/14530.pdf) is accepted by **ECCV 2026**! 
 - **2026.04**: Our papers [R1-SyntheticVL](https://arxiv.org/pdf/2602.03300) and [MM-DeepResearch](https://arxiv.org/pdf/2603.01050) are accepted by **ICML 2026**!
 - **2025.10**: Our new survey paper on [agentic MLLMs](https://arxiv.org/pdf/2510.10991) is released!  
 - **2025.09**: Our papers [Mulberry](https://arxiv.org/abs/2412.18319) and [R1-ShareVL](https://arxiv.org/pdf/2505.16673v1) are accepted by **NeurIPS 2025**! [Mulberry](https://arxiv.org/abs/2412.18319) is selected as a **Spotlight**! 🎉 
@@ -244,6 +246,8 @@ Gongjie Zhang, Zhipeng Luo, Yingchen Yu, Zichen Tian, **Jingyi Zhang**, Shijian 
 - *2015.09 - 2019.06*,  Bachelor of Science, School of Electronic Information Science and Technology, University of Electronic Science and Technology of China (UESTC).
 
 # 💻 Service
+
+**Conference Area Chair:** ICLR, ICML
 
 **Conference reviewer:** NeurIPS, ICLR, ICML, CVPR, ICCV, ECCV, AAAI, BMCV, WACV
 
